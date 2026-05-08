@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "29739114145",
+    "project_id": "joesfirebasemvvm",
+    "storage_bucket": "joesfirebasemvvm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29739114145:android:120ecbe20b024eb123dae0",
+        "android_client_info": {
+          "package_name": "com.josephnyongesa.joesfirebasemvvm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU56htr_HoWQ8kKvsfgJ_bjW_XfWFpvAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
